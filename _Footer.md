@@ -1,2 +1,2 @@
-**Lime** | Mathematics computation engine | version 0.1.2 \
+**Lime** | Mathematics computation engine | version 0.2.0 \
 Lime Project Team | 2021 | MIT
